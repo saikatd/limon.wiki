@@ -6,4 +6,4 @@ Welcome to the limon wiki!
 * for monitoring the performance
 * of multiple servers
 * on a real-time basis
-* to make it as user friendly as possible
+* to make it as user friendly and interactive as possible
